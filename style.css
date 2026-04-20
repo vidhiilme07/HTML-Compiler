@@ -1,0 +1,37 @@
+
+#main{
+    display: flex;
+    gap: 10px;
+}
+#outputarea{
+    border: 1px solid black;
+    max-width: 950px;
+    height: 550px;
+    width: 100%;
+}
+#inputarea{
+    max-width: 950px;
+    height: 550px;
+    width: 100%;
+    background-color: transparent;
+}
+h3{
+    background-color: burlywood;
+    padding: 20px;
+    text-align: center;
+}
+.card{
+    border: 1px solid darkred;
+    padding: 15px;
+    background-color: rgb(236, 236, 174);
+}
+button{
+    background-color: brown;
+    color: beige;
+    padding: 10px;
+    border-radius: 50%;
+    padding-left:20px;
+    padding-right: 20px;
+    margin-left: 50%;
+
+}
